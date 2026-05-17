@@ -1,0 +1,11 @@
+{
+  "name": "agent-ledger",
+  "version": "0.1.0",
+  "description": "Portable local runbooks for multi-agent AI work.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/smoke.mjs",
+    "package": "node scripts/package.mjs"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Ledger"
+  short_description: "Track multi-agent work with local run files."
+  default_prompt: "Use Agent Ledger to plan, track, review, and summarize parallel AI agent work in this workspace."
